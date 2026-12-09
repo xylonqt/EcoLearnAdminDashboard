@@ -1,0 +1,6 @@
+{
+  "name": "EcoLearn Admin Portal",
+  "description": "AI-powered smart waste segregation dashboard for Barangay San Antonio Day Care Center in Mexico, Pampanga, aligned with Republic Act No. 9003.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
